@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.1](https://github.com/wyatt-herkamp/sorting-parquet-writer/compare/v0.3.0...v0.3.1) - 2026-12-04
+
+### Dependencies
+
+- *(deps)* Datafusion, Arrow, and ZSTD updates
+
+### Maintenance
+
+- *(ci)* Setup release plz
+
 ## [0.3.0](2026-08-24)
 - Arrow 59 Upgrade
 
